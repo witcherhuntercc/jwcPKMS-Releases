@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "latestVersion": "1.0.4",
-  "minimumVersion": "1.0.3",
-  "downloadUrl": "https://github.com/witcherhuntercc/jwcPKMS-Releases/releases/download/v1.0.4/jwcPKMS-1.0.4.asar.gz",
-  "hash": "1/QHBWvKJYYF+4q8FE+5ehpBs6Bu/X5ofjZMSGLPgso=",
-  "signature": "QpjUKEvwdpI+qyi6JO3TFjGVNUOxaXADYvxkRLB4T1+KgWe4Fgop10Q86UpBdrHV8zA7rzzHNplbfQtuhIAQ3isQMuGOosdEIQIaoGEgxetAvmvUEODR6Dhmw+PiylZ1+FJ8+3MeqCJ6UPSUn9AvjWiEF42j75O+iCSj3Bg37sNRWiUpzh5rw4C6dCpBG2wqYzYZVQYUQ03SypNp7eQ8EbPvO5uMZkcB6OxOiafYKHjNuiY8yEm4JLiR4aDvckRwCZtpqQuv07Ee9fqFHrKPlk8jDHoyFuDQl4uJIkWvSyWwWxvfzSUtz8L5sL1hYrVbVMAIZa2oTA8nsA5/ES/FExrINMZm5qe5mYvXDA1+82jauPnPD7wR2lHHopOgs+SK1yU5IAmdkUuG47Rd2fDR6Rqkgz/CMYgfCsLlfdu/M2MdIETAp3gg4JzUOrSVH3Q/7ZylrT0+vYr0J9OE18GMLUs718rqau/6sYk7PnesU72qbwjeid3Y6kiRZtHkG+56",
-  "issuedAt": "2026-12-10T14:06:16.077Z",
-  "manifestSignature": "WoPip9e1fVesRQQ7rhCt6RNTGrUTqRpdJvoRTUiDGn8Um1wff4j6Gf5U1IOdro4gZ7JuzS1ubcaoslUlOU+r6fu6slV7SPDM3lpzYrnuY3tK/ClY0kkm2SC5qRFXETYlvVBASzczs1f9unM2lVp4q0f94u9hFxLCmoi+phZFrjG86DhT7t0aVwbq9BzceH/3IRXC/AKh+7CHT8N+HJGeE07Y313FSwqoklkjGM5m/PV/Y+ZTqaV345bsZr2pHOyaw3pdUdJIr4eQHfA039NETlRVYJGRz2SN1xyorwMyy90TYLI20dqA4uDq3NpAN2gB51Aphqq37Q/guQ61LIlFdX0I4JTV9PlYRatLuowuIcVNKVT/RR1dWWwatDjy6QAp69zjB5B1IzRO/o/0jGnok8o3fvapb9JkjwgPJ+Rg2sw02dVmg6AyTLFa0KQnnAasv6po/iRk4kgblG8IwMJDdgMhHuxQEubNc/gcisDocZOUtqtQyH4uI8H+V1XLriKd"
+  "latestVersion": "1.0.5",
+  "minimumVersion": "1.0.4",
+  "downloadUrl": "https://github.com/witcherhuntercc/jwcPKMS-Releases/releases/download/v1.0.5/jwcPKMS-1.0.5.asar.gz",
+  "hash": "nNbPgjFiCpDr1jFCro4drtZNkArtgXp5uRSAijYrzGs=",
+  "signature": "NwevCAMk0TyLnyFXYPylznmb0/PU3Xtqlzgda+tyGbQNWJBlOPvaFg+r3Pvjf8O3Gh00U8hvmjqusF9EZnwLkVTmRKjbwmPfkdn/yaACE38v5RgfAB47DSXJjHjDZGrFyfeXjMahL+WfPdSTCHroKWb27G5tvleTdyRQlfU9ykV7yxAWUFHJpjR2nbVF9qvZ2AuLBu7jfAgePF8xcc2B6I/pBWAojPhnMDXd6gbUwzmngeEt7yPrU8N3pDLLYbf/k2ZPULBqPbEJCV50khoayTYkE0iCsh0ICLla8HZAERCdP+cxaUJpgkvbnJ+sooP3MannTOgnxL6VbP1CH9pQKTWlOXQjTX00pHXEMLqHmodXg1YMnDkUu6Yc1ZvNPNxSP6MS9Wj4KyMtM4pnu0VTxlwVG0QqH29w+f1/DKg3t6r8udFSEg2myaKqIgUZRARkDPho9zTqHZOblKUhl9p986/FK6VYnJBGOH6g1VQ8i8ast211v4fROTxbCBZDM4+v",
+  "issuedAt": "2026-12-10T14:25:03.873Z",
+  "manifestSignature": "PTqwWQJ9ajPw8fPIAqBguOuXWxPXB6mYo3XOYh9PBgHfwtargNC1v67QHg2Gpwk3vAcE/EMUpuHE/eyzgfsea3Gih++TQFTspNr6MCTTV7ouExy2UH+Wxsp1C0cZ3AgL9tBI8W3oBtglKxtYaGN0TtERwoUkhYcsB3rKhCGx6XMyYkUCnJyu8GTGFEmugegQESmTYzM0qsK8HKO8jEx47m/YAIx/XxvJNz5MfDv1+LJGeAcS81FS2jxbB8XcCYuhW6cP7gfosVZ/O6HGjUq5pqDJZ2n2TMkQSRdxEumr6SVUSmTuineQ1OY6Sx12O/4mGldl3eEu+xJ4i77PpkHfLoP67TREykggRMMuoyVc0mLiDUG3nvSGEsI3yYTaa2Yd/eXi8QqJKE+W45kNLUcdS4xQOeS9HUEUwBGGBSy8nA4e+X4jI1oOJfrSlkb0/JdwdY1E+tptO2nUe7nvmdMbKpyXrLkDOMTB8lH+C4ARAspIyR6xjKk2jl/vECwtce9y"
 }
