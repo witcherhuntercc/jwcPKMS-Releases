@@ -19,7 +19,11 @@ The application source code is maintained in a separate private repository.
 
 Update-signing public-key SHA-256:
 
-`81d273201efd7a8bc8118b92c3ec548e08dccb4e353c28b8095ab7fde4913b35`
+`9b9fe8d64272e72a13085c5d38ada3cbbe7f602fc1d1e39141b5caf8a20baf1d`
+
+> The update-signing key was rotated on 2026-12-12 with the 1.0.13 release.
+> Installations older than 1.0.13 embed the previous public key and must install
+> the 1.0.13 installer manually before receiving future signed updates.
 
 Windows Authenticode signing is not available in the current release phase. Windows
 SmartScreen may show an unknown-publisher warning until a commercial code-signing
