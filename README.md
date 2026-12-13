@@ -1,44 +1,91 @@
-# jwcPKMS Releases
+# jwcPKMS
 
-This public repository contains jwcPKMS binary releases and signed update metadata only.
-The application source code is maintained in a separate private repository.
+> **本地优先的个人知识与经验工作空间**  
+> Local-first personal knowledge & experience workspace.
 
-## Downloads
+jwcPKMS 把「资料 → 阅读 → 检索 → 知识 → AI」放进同一个本地工作台。你收集的 PDF、电子书、笔记、项目文档、网页与代码资料不再沉睡在硬盘里，而是成为可检索、可引用、可沉淀、可复用的个人知识资产。
 
-- Windows installer and portable builds are attached to GitHub Releases.
-- macOS arm64/x64 DMGs (ad-hoc signed) are attached when available. 1.0.14 currently ships Windows assets only while the macOS build queue is blocked.
-- `jwcPKMS-<version>.asar.gz` is the application-layer update package.
-- `desktop-releases.json` is the signed stable-channel update manifest.
-- `SHA256SUMS.txt` contains independent SHA-256 checksums for release assets.
+AI 是可选增强层：不配置模型也能完整使用资料管理、阅读、批注、检索与知识沉淀；配置模型后，AI 可以在你的知识库上检索、引用并生成待审核草稿。
 
-## Update security
+## 它能做什么
 
-- Manifest signatures use RSA-3072 with RSA-SHA256.
-- Update-package signatures use the same RSA-3072 identity.
-- The client embeds only the public key and rejects unsigned manifests or packages.
-- Unsigned, malformed, channel-mismatched, or downgrade manifests are rejected.
+### 资料管理与多格式阅读
 
-Update-signing public-key SHA-256:
+- 统一管理 Markdown、PDF、EPUB、DOCX、TXT、HTML、图片、音视频与代码/网页文件。
+- 内嵌阅读器支持 EPUB、PDF、DOCX、TXT；高亮、笔记、书签与原文定位随资源保存。
+- 统一打开入口按文件类型选择阅读器、文档视图、文件工作区或媒体视图，不需要在多个工具之间切换。
+- 外部资料目录按需访问：先找文件、再读取，不强制全量导入或预先索引。
+
+### 知识核心与可追溯检索
+
+- Knowledge Core 负责解析、分块、索引与来源定位，是唯一的知识权威。
+- 分级检索：关键词、章节、全文与可选向量语义检索；语义不可用时自动回退词法检索。
+- 回答与证据带来源文件、行/页/章节等定位，关键结论可以回到原文。
+- 本地 SQLite 索引、索引备份/恢复、文档版本与资源版本管理。
+
+### AI 对话、Agent 与选区问答
+
+- AI 对话以 Agent Ledger 为会话权威，支持本地知识与文件工具，而不是只凭模型记忆作答。
+- 每条回答下方自动做一次本地检索并列出匹配文件，模型是否调用工具都能看到证据来源。
+- 选中文本即可「快速问答」：回答下列出来源文件；发送前可预览将使用的资料。
+- 未配置模型时仍可输入问题并「检索」本地资料，显示匹配文件（不生成回答）。
+- 远程模型外发前必须确认，并披露将发送的本地资料、选区与历史消息；更新清单与更新包均签名。
+
+### 知识沉淀、经验与 Skill
+
+- 待审核 Inbox：AI 生成内容默认进入草稿，人工审核后才成为正式知识。
+- Experience / Skill / Evidence：把实践验证过的经验与可复用能力从一般知识中独立出来。
+- 知识图谱、标签、项目/集合、资源关系与知识候选，支持从资料到知识的持续沉淀。
+
+### 工作区、窗口与标签
+
+- 统一窗口管理器、标签页、工作区布局保存/恢复与多窗口协作。
+- 阅读器、文档视图、文件工作区、资料详情与 AI 对话可以在同一工作区内协同。
+
+### CLI 与 MCP
+
+- 内置 `jwcpkms` CLI，可在终端检查、搜索与整理 Vault。
+- 提供 MCP Server，让外部 Agent 通过受控工具读取知识、文档与经验。
+
+### 本地优先与隐私
+
+- 默认本地运行、本地索引；不依赖云端服务即可完成阅读、检索与知识管理。
+- 远程模型只在你明确确认后接收上下文；AI 写入只生成待审核草稿。
+- 更新使用 RSA-3072 签名清单与签名应用包，客户端拒绝未签名或降级更新。
+
+## 下载
+
+- **Windows**：`jwcPKMS-Setup-<version>-x64.exe`（安装器）与 `jwcPKMS-Portable-<version>-x64.exe`（便携版）。
+- **macOS**：`jwcPKMS-<version>-arm64.dmg` / `jwcPKMS-<version>-x64.dmg`（ad-hoc 签名），在可用时随 Release 附上；1.0.14 当前因构建队列限制仅提供 Windows 资产。
+- **应用层更新**：`jwcPKMS-<version>.asar.gz`。
+- **更新清单**：`desktop-releases.json`（RSA-SHA256 签名）。
+- **校验和**：`SHA256SUMS.txt`。
+
+最新版本与完整资产见 [GitHub Releases](https://github.com/witcherhuntercc/jwcPKMS-Releases/releases)。
+
+## 更新安全
+
+- 清单签名使用 RSA-3072 / RSA-SHA256；应用包使用同一身份签名。
+- 客户端只内置公钥，拒绝未签名、格式错误、频道不匹配或降级清单。
+- 更新验证失败时 fail-closed，继续运行当前已安装版本。
+
+更新签名公钥 SHA-256：
 
 `9b9fe8d64272e72a13085c5d38ada3cbbe7f602fc1d1e39141b5caf8a20baf1d`
 
-> The update-signing key was rotated on 2026-12-12 with the 1.0.13 release.
-> Installations older than 1.0.13 embed the previous public key and must install
-> the 1.0.13 installer manually before receiving future signed updates.
+> 更新签名密钥已于 2026-12-12（1.0.13）轮换。早于 1.0.13 的安装内置旧公钥，必须先手动安装 1.0.13 或更新版本的安装器。
 
-Windows Authenticode signing is not available in the current release phase. Windows
-SmartScreen may show an unknown-publisher warning until a commercial code-signing
-certificate is introduced in a later release phase.
+## 平台说明
 
-macOS builds use ad-hoc signing and are not notarized. If macOS reports that the app
-is damaged, open it once via Finder right-click → Open, or run:
+- Windows 暂无 Authenticode 证书，SmartScreen 可能提示未知发布者。
+- macOS 构建使用 ad-hoc 签名、未公证；如提示「已损坏」，请通过 Finder 右键「打开」，或运行：
 
 ```bash
 xattr -dr com.apple.quarantine /Applications/jwcPKMS.app
 ```
 
-## Do not publish
+## 仓库说明
 
-- Source code, internal documentation, credentials, or development configuration.
-- Private signing keys.
-- Packages that were not produced and verified by the private release workflow.
+本仓库只包含 jwcPKMS 的二进制发布物与签名更新元数据，不包含应用源码。应用源码维护在私有仓库。
+
+请勿在本仓库发布：源码、内部文档、凭据、开发配置、私钥，以及未经私有发布流程构建和验证的包。
