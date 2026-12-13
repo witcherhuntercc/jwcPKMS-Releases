@@ -6,6 +6,7 @@ The application source code is maintained in a separate private repository.
 ## Downloads
 
 - Windows installer and portable builds are attached to GitHub Releases.
+- macOS arm64/x64 DMGs (ad-hoc signed) are attached when available. 1.0.14 currently ships Windows assets only while the macOS build queue is blocked.
 - `jwcPKMS-<version>.asar.gz` is the application-layer update package.
 - `desktop-releases.json` is the signed stable-channel update manifest.
 - `SHA256SUMS.txt` contains independent SHA-256 checksums for release assets.
@@ -28,6 +29,13 @@ Update-signing public-key SHA-256:
 Windows Authenticode signing is not available in the current release phase. Windows
 SmartScreen may show an unknown-publisher warning until a commercial code-signing
 certificate is introduced in a later release phase.
+
+macOS builds use ad-hoc signing and are not notarized. If macOS reports that the app
+is damaged, open it once via Finder right-click → Open, or run:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/jwcPKMS.app
+```
 
 ## Do not publish
 
