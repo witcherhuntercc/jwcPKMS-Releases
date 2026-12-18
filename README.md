@@ -56,12 +56,12 @@ AI 是可选增强层：不配置模型也能完整使用资料管理、阅读�
 ## 下载
 
 - **Windows**：`jwcPKMS-Setup-<version>-x64.exe`（安装器）与 `jwcPKMS-Portable-<version>-x64.exe`（便携版）。
-- **macOS**：`jwcPKMS-<version>-arm64.dmg` / `jwcPKMS-<version>-x64.dmg`（ad-hoc 签名），在可用时随 Release 附上；1.0.14 当前因构建队列限制仅提供 Windows 资产。
+- **macOS**：`jwcPKMS-<version>-arm64.dmg` / `jwcPKMS-<version>-x64.dmg`（ad-hoc 签名），在可用时随 Release 附上；1.0.15 当前因构建队列限制仅提供 Windows 资产。
 - **应用层更新**：`jwcPKMS-<version>.asar.gz`。
 - **更新清单**：`desktop-releases.json`（RSA-SHA256 签名）。
 - **校验和**：`SHA256SUMS.txt`。
 
-最新版本与完整资产见 [GitHub Releases](https://github.com/witcherhuntercc/jwcPKMS-Releases/releases)。
+已公开的版本和平台资产以 [GitHub Releases](https://github.com/witcherhuntercc/jwcPKMS-Releases/releases) 实际列出为准。本机内部构建不属于这个下载渠道。
 
 ## 更新安全
 
@@ -86,6 +86,6 @@ xattr -dr com.apple.quarantine /Applications/jwcPKMS.app
 
 ## 仓库说明
 
-本仓库只包含 jwcPKMS 的二进制发布物与签名更新元数据，不包含应用源码。应用源码维护在私有仓库。
+本仓库只包含 jwcPKMS 的二进制发布物与签名更新元数据，不包含应用源码。应用源码维护在私有仓库。第三方组件的归属与分发说明见对应安装包附带的 NOTICE 文件。
 
 请勿在本仓库发布：源码、内部文档、凭据、开发配置、私钥，以及未经私有发布流程构建和验证的包。
