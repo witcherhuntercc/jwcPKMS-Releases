@@ -56,7 +56,7 @@ AI 是可选增强层：不配置模型也能完整使用资料管理、阅读�
 ## 下载
 
 - **Windows**：`jwcPKMS-Setup-<version>-x64.exe`（安装器）与 `jwcPKMS-Portable-<version>-x64.exe`（便携版）。
-- **macOS**：`jwcPKMS-<version>-arm64.dmg` / `jwcPKMS-<version>-x64.dmg`（ad-hoc 签名），在可用时随 Release 附上；1.0.15 当前因构建队列限制仅提供 Windows 资产。
+- **macOS**：`jwcPKMS-<version>-arm64.dmg` / `jwcPKMS-<version>-x64.dmg`（ad-hoc 签名），在可用时随 Release 附上；1.0.16 当前因构建队列限制仅提供 Windows 资产。
 - **应用层更新**：`jwcPKMS-<version>.asar.gz`。
 - **更新清单**：`desktop-releases.json`（RSA-SHA256 签名）。
 - **校验和**：`SHA256SUMS.txt`。
